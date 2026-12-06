@@ -27,7 +27,7 @@ export default function B2B() {
     <section id="b2b" className="sec"><div className="wrap">
       <Reveal as="p" className="eyebrow">B2B supply</Reveal>
       <Reveal as="h2">Energy products for business: buy in bulk, direct from ENERVEX</Reveal>
-      <Reveal as="p" className="sub">Supplying installers, EPC contractors, dealers, developers and enterprises with solar, storage, EV charging and energy-saving equipment, backed by quotes, invoicing and delivery support.</Reveal>
+      <Reveal as="p" className="sub">Supplying across India: installers, EPC contractors, dealers, developers and enterprises with solar, storage, EV charging and energy-saving equipment, backed by quotes, invoicing and delivery support.</Reveal>
       <div className="tabs tabs-lt" role="tablist">{cats.map(c => <button key={c} role="tab" aria-selected={cat === c} className={cat === c ? 'on' : ''} onClick={() => setCat(c)}>{c}</button>)}</div>
       <div className="grid3 b2b-grid">
         {shown.map(([c, ico, t, d, pts]) => (
@@ -44,7 +44,7 @@ export default function B2B() {
         {terms.map(([ico, t, d], i) => <Reveal key={t} delay={i * 80} className="b2b-term"><Icon n={ico} size={26} /><div><h4>{t}</h4><p>{d}</p></div></Reveal>)}
       </div>
       <Reveal className="b2b-banner">
-        <div><h3>Dealer, installer or procurement team?</h3><p>Share your requirement and quantity. We will respond with a quote and lead time.</p></div>
+        <div><h3>Dealer, installer or procurement team?</h3><p>Share your requirement and quantity. We supply across India and will respond with a quote and lead time.</p></div>
         <a href="#contact" className="btn">Get a B2B quote</a>
       </Reveal>
     </div></section>

@@ -48,7 +48,7 @@ export function Process() {
 
 export const Why = () => (
   <section className="sec dark why"><div className="wrap grid3">
-    {[['Broad engineering skills', 'Renewable generation, storage and core electrical work handled by one accountable team.'], ['Local service teams', 'Engineers and AMC support across Tamil Nadu and key Indian states.'], ['Measured savings', 'Software and meters show what you generate, use and save, so results are visible.']]
+    {[['Broad engineering skills', 'Renewable generation, storage and core electrical work handled by one accountable team.'], ['Local service teams', 'Engineers and AMC support across Tamil Nadu.'], ['Measured savings', 'Software and meters show what you generate, use and save, so results are visible.']]
       .map(([t, d], i) => <Reveal key={t} delay={i * 100} className="card glass"><h3>{t}</h3><p>{d}</p></Reveal>)}
   </div></section>
 );
@@ -102,7 +102,7 @@ export const Footer = () => (
   <footer><div className="wrap">
     <div className="fcols">
       <div><span className="brand foot-logo"><img src="/logo.png" alt="ENERVEX Power Enterprise" width="965" height="309" /></span>
-        <p>Renewable energy and electrical engineering, energy-saving software and smart power-saver products for homes and enterprises across Tamil Nadu and India.</p></div>
+        <p>Renewable energy and electrical engineering, energy-saving software and smart power-saver products for homes and enterprises across Tamil Nadu.</p></div>
       <div><h5>Solutions</h5><a href="#solutions">Solar, wind &amp; storage</a><a href="#solutions">EV charging</a><a href="#products">Home automation</a><a href="#solutions">Electrical engineering</a></div>
       <div><h5>Enterprise</h5><a href="#enterprise">Industries we serve</a><a href="#ai">ENERVEX AI</a><a href="#enterprise">Commercial models</a><a href="#calculator">Savings calculator</a></div>
       <div><h5>Company</h5><a href="#process">How it works</a><a href="#locations">Locations</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>

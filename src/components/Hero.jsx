@@ -51,9 +51,9 @@ export default function Hero() {
           <div className="fchip c3"><i className="live-dot ev-dot" /> EV charging on surplus power</div>
         </div>
         <div className="wrap hero-in">
-          <Reveal as="p" className="eyebrow">Power Enterprise · Tamil Nadu &amp; Pan-India</Reveal>
-          <Reveal as="h1">Engineering <span className="grad">renewable, efficient</span> power for India.</Reveal>
-          <Reveal as="p" className="lead">Solar, wind, storage, EV charging and complete electrical engineering, plus AI energy software and smart-home power-saver products that find and stop wasted power. Designed, installed and supported end-to-end.</Reveal>
+          <Reveal as="p" className="eyebrow">Power Enterprise · Tamil Nadu</Reveal>
+          <Reveal as="h1">Engineering <span className="grad">renewable, efficient</span> power for Tamil Nadu.</Reveal>
+          <Reveal as="p" className="lead">Solar, wind, storage, EV charging and AI energy software that stops wasted power. Designed, installed and supported end-to-end.</Reveal>
           <Reveal className="cta"><a href="#enterprise" className="btn">Enterprise solutions</a><a href="#solutions" className="btn ghost">Explore all solutions</a></Reveal>
           <Reveal className="stats pillars">
             <div><b>Renewable</b><span>Solar, wind &amp; storage</span></div>

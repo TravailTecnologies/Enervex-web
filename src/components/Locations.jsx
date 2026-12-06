@@ -1,24 +1,22 @@
 import { useMemo, useRef, useState } from 'react';
 import { Reveal } from '../hooks.jsx';
-import { TN, IN, TN_OUT, INDIA_OUT, proj } from '../data.js';
+import { TN, TN_OUT, proj } from '../data.js';
 
 export default function Locations({ onPick }) {
-  const [mode, setMode] = useState('TN'); const [region, setRegion] = useState('All'); const [q, setQ] = useState('');
+  const mode = 'TN'; const [region, setRegion] = useState('All'); const [q, setQ] = useState('');
   const [tip, setTip] = useState(null); const box = useRef(null);
-  const data = mode === 'TN' ? TN : IN, P = proj[mode], out = mode === 'TN' ? TN_OUT : INDIA_OUT;
+  const data = TN, P = proj.TN, out = TN_OUT;
   const regions = useMemo(() => ['All', ...new Set(data.map(d => d[3]))], [data]);
   const match = d => (region === 'All' || d[3] === region) && (!q || d[0].toLowerCase().includes(q.trim().toLowerCase()));
   const list = data.filter(match);
-  const sw = m => { setMode(m); setRegion('All'); setQ(''); };
   const path = 'M' + out.map(([lo, la]) => P(la, lo).join(',')).join('L') + 'Z';
   const move = (e, d) => { const r = box.current.getBoundingClientRect(); setTip({ x: e.clientX - r.left + 14, y: e.clientY - r.top - 10, d }); };
   return (
     <section id="locations" className="sec dark"><div className="wrap">
       <Reveal as="p" className="eyebrow">Our footprint</Reveal>
-      <Reveal as="h2">Based in Tamil Nadu, working across India</Reveal>
+      <Reveal as="h2">Based in Tamil Nadu, serving all of Tamil Nadu</Reveal>
       <div className="mapwrap">
         <Reveal className="mapbox"><div ref={box} style={{ position: 'relative' }}>
-          <div className="toggle"><button className={mode === 'TN' ? 'on' : ''} onClick={() => sw('TN')}>Tamil Nadu</button><button className={mode === 'IN' ? 'on' : ''} onClick={() => sw('IN')}>India</button></div>
           <svg id="map" viewBox="0 0 600 640" role="img" aria-label="Service locations map">
             <path className="land" d={path} />
             {data.map((d, i) => { const [n, la, lo, , major] = d, [x, y] = P(la, lo), hit = match(d);

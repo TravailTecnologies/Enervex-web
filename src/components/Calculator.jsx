@@ -28,7 +28,7 @@ export default function Calculator() {
         <Reveal as="label" className="range">Monthly bill: <b>{inr(b)}</b>
           <input type="range" min="500" max="30000" step="250" value={b} onChange={e => setB(+e.target.value)} /></Reveal>
         <Reveal as="label" className="sel">Customer type
-          <select value={type} onChange={e => setType(e.target.value)}><option value="res">Residential (Tamil Nadu)</option><option value="resIN">Residential (other state)</option><option value="com">Commercial / Industrial</option></select></Reveal>
+          <select value={type} onChange={e => setType(e.target.value)}><option value="res">Residential (Tamil Nadu)</option><option value="com">Commercial / Industrial</option></select></Reveal>
       </div>
       <Reveal className="result">
         <Row big k="Recommended system" v={r.kw + ' kW'} />
