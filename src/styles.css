@@ -617,3 +617,93 @@ footer .brand,.fcols h5{color:#0a0a0a}
  .fcols{gap:28px}
  input,select,textarea{font-size:16px}
 }
+
+/* ===================== ENTERPRISE POLISH + MOTION ===================== */
+:root{--sh1:0 1px 2px rgba(10,20,15,.05),0 8px 28px -10px rgba(10,20,15,.12);--sh2:0 2px 4px rgba(10,20,15,.06),0 28px 60px -18px rgba(0,150,85,.28)}
+body{font-feature-settings:"cv11","ss01","tnum"}
+.sec h2{letter-spacing:-.035em;font-weight:800}
+.sec>.wrap>.eyebrow,.sec .eyebrow{font-weight:700;letter-spacing:.18em;color:var(--gd)}
+.sec h2:after{content:"";display:block;width:64px;height:4px;border-radius:4px;margin-top:18px;background:linear-gradient(90deg,var(--green),#7be8b4);transform-origin:left;animation:ruleIn 1s cubic-bezier(.2,.7,.2,1) both}
+
+/* hero: animated mesh + grid on white */
+.hero{background:radial-gradient(900px 520px at 85% 8%,rgba(0,196,111,.16),transparent 60%),radial-gradient(700px 480px at 0 100%,rgba(0,196,111,.10),transparent 60%),#fff}
+.gridbg{opacity:1;background-image:linear-gradient(rgba(0,120,70,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(0,120,70,.07) 1px,transparent 1px)}
+.aurora{opacity:.35;filter:blur(110px)}
+.hero h1{animation:riseIn .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .lead{animation:riseIn .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.hero .cta{animation:riseIn .9s .3s cubic-bezier(.2,.7,.2,1) both}
+.hero .eyebrow{animation:riseIn .8s cubic-bezier(.2,.7,.2,1) both}
+.pillars>div,.stats>div{animation:riseIn .8s cubic-bezier(.2,.7,.2,1) both}
+.pillars>div:nth-child(1),.stats>div:nth-child(1){animation-delay:.45s}
+.pillars>div:nth-child(2),.stats>div:nth-child(2){animation-delay:.55s}
+.pillars>div:nth-child(3),.stats>div:nth-child(3){animation-delay:.65s}
+.pillars>div:nth-child(4),.stats>div:nth-child(4){animation-delay:.75s}
+.grad{background:linear-gradient(100deg,#00a35d,#00d884,#00a35d);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 6s linear infinite}
+.fchip{animation:float 7s ease-in-out infinite}
+
+/* buttons */
+.btn{position:relative;overflow:hidden;box-shadow:0 10px 28px -8px rgba(0,196,111,.55);transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 36px -8px rgba(0,196,111,.65)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.ghost{box-shadow:none}
+.btn-sm:before,.btn:not(.ghost):before{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:sweep 4s ease-in-out infinite}
+
+/* nav */
+.nav{border:1px solid var(--line);box-shadow:0 8px 30px -10px rgba(10,20,15,.18)}
+.nav nav a{font-weight:600}
+.nav nav a:after{background:var(--green)}
+
+/* cards: lift + animated gradient edge */
+.card,.steps li,.ai-st,.mini .card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s;box-shadow:var(--sh1)}
+.card:hover,.steps li:hover{transform:translateY(-8px);box-shadow:var(--sh2);border-color:rgba(0,196,111,.55)}
+.card:after{height:3px;background:linear-gradient(90deg,var(--green),#7be8b4,var(--green));background-size:200% 100%;transform:scaleX(0);transform-origin:left;transition:transform .5s;animation:shine 3s linear infinite}
+.card:hover:after{transform:scaleX(1)}
+.card:hover .ico{transform:scale(1.08) rotate(-4deg);background:var(--green);color:#0a0a0a}
+.ico{transition:transform .35s,background .35s,color .35s}
+.ai-st:hover{transform:translateX(6px);border-color:var(--green)}
+
+/* staggered reveal for grids */
+.reveal{filter:none;transform:translateY(34px)}
+.reveal.in{transform:none}
+.grid3>.reveal:nth-child(3n+2),.grid2>.reveal:nth-child(2n),.mini>.reveal:nth-child(3n+2){transition-delay:.1s}
+.grid3>.reveal:nth-child(3n),.mini>.reveal:nth-child(3n){transition-delay:.2s}
+
+/* marquee */
+.marquee{box-shadow:inset 0 1px 0 rgba(0,0,0,.08),inset 0 -1px 0 rgba(0,0,0,.08)}
+.track{animation-duration:34s}.marquee:hover .track{animation-play-state:paused}
+
+/* flow + stepper */
+.node{border-radius:12px;box-shadow:var(--sh1);transition:.3s}.node:hover{background:var(--green);transform:translateY(-3px)}
+.flow i{background:repeating-linear-gradient(90deg,var(--green) 0 8px,transparent 8px 16px);background-size:16px 3px;animation:dash 1s linear infinite}
+.stp li.on .dot{background:var(--green);border-color:var(--green)}
+.stp-detail{box-shadow:var(--sh1);border-radius:20px}
+
+/* data panels */
+.result,.live{box-shadow:var(--sh1);border-radius:20px}
+.bar i{background:linear-gradient(90deg,var(--green),#7be8b4,var(--green));background-size:200% 100%;animation:shine 2.5s linear infinite}
+.dotlive{background:var(--green)}
+.lfeed li{animation:riseIn .5s both}
+.lline{stroke-dasharray:1200;animation:drawLine 3s ease-out both}
+
+/* tables: enterprise look */
+th{background:#f4faf7;border-bottom:2px solid var(--green)}
+tbody tr{transition:background .2s}tbody tr:hover{background:#f4faf7}
+
+/* inputs */
+input,select,textarea{transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--green);box-shadow:0 0 0 4px rgba(0,196,111,.2)}
+details{transition:box-shadow .3s,border-color .3s}details[open]{border-color:var(--green);box-shadow:var(--sh1)}
+
+/* footer */
+footer{background:#0a0a0a;color:#d4dcd8;border-top:4px solid var(--green)}
+footer .brand,.fcols h5{color:#fff}
+.fcols p,.fcols a,.fbase{color:#b9c4be}
+.fcols a{transition:color .2s,transform .2s}.fcols a:hover{color:var(--green);transform:translateX(4px)}
+.fbase{border-top-color:rgba(255,255,255,.14)}
+.foot-logo{background:#fff}
+
+@keyframes riseIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes ruleIn{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes drawLine{from{stroke-dashoffset:1200}to{stroke-dashoffset:0}}
+@media(max-width:560px){.sec h2:after{width:48px;margin-top:14px}.card:hover,.steps li:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.btn:before,.grad,.bar i,.card:after{animation:none!important}.hero h1,.hero .lead,.hero .cta,.pillars>div,.stats>div{animation:none!important}}
