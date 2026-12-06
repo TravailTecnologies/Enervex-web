@@ -1,8 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" width="280" height="60" role="img" aria-label="ENERVEX Power Enterprise">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3fb0"/><stop offset="1" stop-color="#1f8a3a"/></linearGradient></defs>
-  <rect x="4" y="6" width="48" height="48" rx="14" fill="url(#g)"/>
-  <path d="M18 19h17v5H24v4h9v5h-9v4h11v5H18z" fill="#fff"/>
-  <path d="M38 19l-7 13h5l-4 11 10-15h-6z" fill="#7dff9e"/>
-  <text x="64" y="38" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="30" letter-spacing="1"><tspan fill="#1a3fb0">ENER</tspan><tspan fill="#1f8a3a">VEX</tspan></text>
-  <text x="65" y="53" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="9.5" letter-spacing="3.6" fill="#0a0a0a">POWER ENTERPRISE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 110" width="380" height="110" role="img" aria-label="ENERVEX Power Enterprise">
+  <!-- ring: blue top-left sweeping to green bottom-right, ending in a plug -->
+  <path d="M74 12 A44 44 0 0 0 14 70" fill="none" stroke="#1a3fb0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M14 70 A44 44 0 0 0 80 88" fill="none" stroke="#1f7a2a" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(84 80) rotate(-52)">
+    <rect x="-5" y="-4" width="12" height="8" rx="2" fill="#1f7a2a"/>
+    <rect x="7" y="-6" width="3" height="12" rx="1" fill="#1f7a2a"/>
+    <rect x="10" y="-4.5" width="7" height="2" fill="#1f7a2a"/><rect x="10" y="2.5" width="7" height="2" fill="#1f7a2a"/>
+  </g>
+  <!-- EP monogram -->
+  <g transform="skewX(-10)" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="54">
+    <text x="30" y="72" fill="#1a3fb0">E</text>
+    <text x="62" y="72" fill="#1f7a2a">P</text>
+  </g>
+  <path d="M60 38 L48 62 H57 L51 80 L70 55 H60 L66 38 Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M60 40 L50 61 H58 L53 76 L68 56 H59 L64 40 Z" fill="#1f7a2a"/>
+  <!-- wordmark -->
+  <text x="112" y="62" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="46" letter-spacing="1"><tspan fill="#1a3fb0">ENER</tspan><tspan fill="#1f7a2a">VEX</tspan></text>
+  <line x1="114" y1="78" x2="136" y2="78" stroke="#333" stroke-width="1.5"/>
+  <text x="144" y="83" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14" letter-spacing="3" fill="#111">POWER ENTERPRISE</text>
+  <line x1="350" y1="78" x2="372" y2="78" stroke="#333" stroke-width="1.5"/>
+  <text x="114" y="102" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="10.5" letter-spacing="3" fill="#1f7a2a">CLEAN ENERGY • SMART FUTURE</text>
 </svg>

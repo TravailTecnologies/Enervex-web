@@ -792,3 +792,8 @@ footer .brand,.fcols h5{color:#fff}
  .logo-link .lg-text b{font-size:1.25rem}
  .logo-link .lg-text small{font-size:.5rem;letter-spacing:.18em}
 }
+
+/* logo: faithful vector of original brand mark */
+.logo-link img,.nav.solid .logo-link img{height:52px;width:auto}
+@media(max-width:560px){.logo-link img,.nav.solid .logo-link img{height:46px}}
+@media(max-width:360px){.logo-link img,.nav.solid .logo-link img{height:40px}}
