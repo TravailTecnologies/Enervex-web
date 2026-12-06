@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ENERVEX Power Enterprise | Solar, EV Charging & Battery Storage</title>
+<meta name="description" content="ENERVEX Power Enterprise: rooftop solar, EV charging and battery energy storage across Tamil Nadu and India, with subsidy assistance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="brand"><span class="bolt">⚡</span>ENER<b>VEX</b></a>
+  <nav id="menu">
+    <a href="#solutions">Solutions</a>
+    <a href="#subsidy">Subsidies</a>
+    <a href="#calculator">Calculator</a>
+    <a href="#locations">Locations</a>
+    <a href="#process">Process</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a href="#contact" class="btn btn-sm">Get free quote</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<section class="hero" id="home">
+  <canvas id="bg"></canvas>
+  <div class="sun"></div>
+  <div class="wrap hero-in">
+    <p class="eyebrow reveal">Power Enterprise · Tamil Nadu &amp; Pan-India</p>
+    <h1 class="reveal">Powering India with <span class="grad">clean, smart</span> energy.</h1>
+    <p class="lead reveal">Rooftop solar, EV charging infrastructure and battery energy storage, engineered end-to-end, with government subsidy paperwork handled for you.</p>
+    <div class="cta reveal">
+      <a href="#calculator" class="btn">Calculate my subsidy</a>
+      <a href="#locations" class="btn ghost">Find service near me</a>
+    </div>
+    <div class="stats reveal">
+      <div><b data-count="1200" data-suffix="+">0</b><span>Installations</span></div>
+      <div><b data-count="38" data-suffix="">0</b><span>Districts served</span></div>
+      <div><b data-count="25" data-suffix=" yr">0</b><span>Panel warranty</span></div>
+      <div><b data-count="15" data-suffix=" MW+">0</b><span>Capacity delivered</span></div>
+    </div>
+  </div>
+  <div class="scroll">scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Rooftop Solar</span><span>EV Charging</span><span>Battery Storage</span><span>PM Surya Ghar</span><span>PM-KUSUM</span><span>Net Metering</span><span>Commercial &amp; Industrial</span>
+  <span>Rooftop Solar</span><span>EV Charging</span><span>Battery Storage</span><span>PM Surya Ghar</span><span>PM-KUSUM</span><span>Net Metering</span><span>Commercial &amp; Industrial</span>
+</div></div>
+
+<section id="solutions" class="sec">
+  <div class="wrap">
+    <p class="eyebrow reveal">What we do</p>
+    <h2 class="reveal">One partner for the whole energy stack</h2>
+    <div class="grid3">
+      <article class="card tilt reveal">
+        <div class="ico">☀️</div><h3>Solar PV</h3>
+        <p>On-grid, off-grid and hybrid rooftop systems for homes, housing societies, factories, schools and farms. Tier-1 mono PERC / TOPCon modules, DCR options for subsidy.</p>
+        <ul><li>1 kW – 1 MW+</li><li>Net-metering support</li><li>Remote monitoring app</li></ul>
+      </article>
+      <article class="card tilt reveal">
+        <div class="ico">🔌</div><h3>EV Charging</h3>
+        <p>AC and DC fast chargers for homes, apartments, offices, fleets and highway sites, solar-integrated and OCPP-ready.</p>
+        <ul><li>3.3 kW – 120 kW</li><li>Load management</li><li>Billing &amp; app integration</li></ul>
+      </article>
+      <article class="card tilt reveal">
+        <div class="ico">🔋</div><h3>Battery Storage</h3>
+        <p>LiFePO₄ battery energy storage for backup, peak shaving and solar self-consumption, scaling from home to industrial.</p>
+        <ul><li>5 kWh – multi-MWh</li><li>Smart BMS</li><li>Seamless backup switchover</li></ul>
+      </article>
+    </div>
+
+    <div class="flow reveal" aria-label="Energy flow">
+      <div class="node">☀️ Sun</div><i></i><div class="node">Solar panels</div><i></i><div class="node">Inverter + Battery</div><i></i><div class="node">Home / Factory</div><i></i><div class="node">🚗 EV</div>
+    </div>
+  </div>
+</section>
+
+<section id="subsidy" class="sec dark">
+  <div class="wrap">
+    <p class="eyebrow reveal">Subsidy &amp; incentives</p>
+    <h2 class="reveal">Government support, simplified</h2>
+    <p class="sub reveal">We handle registration, DISCOM approval, inspection and subsidy claim. Figures below are indicative; scheme rules change, so we confirm current terms before you sign.</p>
+
+    <div class="tabs reveal" role="tablist">
+      <button class="on" data-tab="t1">Residential Solar</button>
+      <button data-tab="t2">Farmers (PM-KUSUM)</button>
+      <button data-tab="t3">Commercial / Industrial</button>
+      <button data-tab="t4">EV &amp; Storage</button>
+    </div>
+
+    <div class="panel on" id="t1">
+      <div class="grid2">
+        <div class="card glass">
+          <h3>PM Surya Ghar: Muft Bijli Yojana (Central)</h3>
+          <table>
+            <tr><th>System size</th><th>Central subsidy</th></tr>
+            <tr><td>Up to 2 kW</td><td>₹30,000 per kW</td></tr>
+            <tr><td>Additional 1 kW (2–3 kW)</td><td>₹18,000 per kW</td></tr>
+            <tr><td>3 kW and above</td><td class="hl">₹78,000 (maximum)</td></tr>
+          </table>
+          <p class="note">Apply on pmsuryaghar.gov.in. Requires DCR modules and a registered vendor. Collateral-free loans are available at concessional rates.</p>
+        </div>
+        <div class="card glass">
+          <h3>Tamil Nadu State Top-up</h3>
+          <p>Tamil Nadu has offered an additional state subsidy for residential rooftop solar (commonly cited at up to ₹20,000 for systems up to 3 kW) through TNPDCL / TEDA, alongside net-metering benefits.</p>
+          <ul class="ticks"><li>Net metering via TNPDCL</li><li>Reduced electricity bill to near zero</li><li>Subsidy credited directly to bank</li></ul>
+          <p class="note">Verify the current state amount with us; it depends on the active notification.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="t2">
+      <div class="grid2">
+        <div class="card glass"><h3>PM-KUSUM Component B &amp; C</h3>
+          <ul class="ticks"><li>Standalone solar pumps: about 30% central + state share, farmer pays the balance</li><li>Solarisation of grid-connected agricultural pumps</li><li>Sell surplus power to DISCOM for extra income</li></ul></div>
+        <div class="card glass"><h3>Why it works</h3><p>Daytime irrigation power, no diesel, no load-shedding, and a 25-year asset. Typical farmer contribution is about 40% of the benchmark cost. We help with TEDA registration and site survey.</p></div>
+      </div>
+    </div>
+
+    <div class="panel" id="t3">
+      <div class="grid2">
+        <div class="card glass"><h3>Commercial &amp; Industrial</h3>
+          <ul class="ticks"><li>40% accelerated depreciation benefit (as per prevailing IT rules)</li><li>Open access / captive and group captive models</li><li>OPEX (RESCO / PPA) model with zero upfront cost</li><li>Net-metering or behind-the-meter use</li></ul></div>
+        <div class="card glass"><h3>Housing societies &amp; RWAs</h3><p>Central support is available for common-facility solar in group housing societies (indicatively ₹18,000 per kW up to 500 kW total). We design shared systems with equitable bill credits.</p></div>
+      </div>
+    </div>
+
+    <div class="panel" id="t4">
+      <div class="grid2">
+        <div class="card glass"><h3>EV Incentives</h3>
+          <ul class="ticks"><li>PM E-DRIVE support for EVs and public charging infrastructure</li><li>Tamil Nadu EV policy: road tax / registration concessions (check current validity)</li><li>Concessional EV tariff for charging connections</li></ul></div>
+        <div class="card glass"><h3>Battery Storage</h3><p>Storage is increasingly supported by viability-gap and PLI-linked schemes. For homes it is not yet separately subsidised, but we structure it with solar to maximise savings and backup.</p></div>
+      </div>
+    </div>
+    <p class="disc">Disclaimer: subsidy amounts, eligibility and deadlines are set by MNRE / state agencies and may change. Always confirm on official portals.</p>
+  </div>
+</section>
+
+<section id="calculator" class="sec">
+  <div class="wrap calc">
+    <div>
+      <p class="eyebrow reveal">Instant estimate</p>
+      <h2 class="reveal">Solar savings &amp; subsidy calculator</h2>
+      <p class="sub reveal">Move the slider to your average monthly electricity bill.</p>
+      <label class="range reveal">Monthly bill: <b id="billVal">₹3,000</b>
+        <input id="bill" type="range" min="500" max="30000" step="250" value="3000"></label>
+      <label class="sel reveal">Customer type
+        <select id="ctype"><option value="res">Residential (Tamil Nadu)</option><option value="resIN">Residential (other state)</option><option value="com">Commercial / Industrial</option></select></label>
+    </div>
+    <div class="result reveal">
+      <div class="row big"><span>Recommended system</span><b id="rKw">–</b></div>
+      <div class="row"><span>Estimated cost</span><b id="rCost">–</b></div>
+      <div class="row"><span>Central subsidy</span><b id="rCen" class="green">–</b></div>
+      <div class="row"><span>State subsidy (indicative)</span><b id="rSt" class="green">–</b></div>
+      <div class="row big"><span>Net investment</span><b id="rNet">–</b></div>
+      <div class="row"><span>Yearly savings</span><b id="rSave">–</b></div>
+      <div class="row"><span>Payback</span><b id="rPay">–</b></div>
+      <div class="row"><span>CO₂ avoided / year</span><b id="rCo2">–</b></div>
+      <div class="bar"><i id="payBar"></i></div>
+      <a href="#contact" class="btn full">Book a site survey</a>
+      <p class="note">Assumes ~₹7/unit tariff, ~4 units/kW/day generation, ₹60,000/kW cost. Real quotes depend on roof, load and equipment.</p>
+    </div>
+  </div>
+</section>
+
+<section id="locations" class="sec dark">
+  <div class="wrap">
+    <p class="eyebrow reveal">Our footprint</p>
+    <h2 class="reveal">Serving every part of Tamil Nadu and India</h2>
+    <div class="mapwrap">
+      <div class="mapbox reveal">
+        <div class="toggle"><button class="on" id="mTN">Tamil Nadu</button><button id="mIN">India</button></div>
+        <svg id="map" viewBox="0 0 600 640" role="img" aria-label="Service locations map"></svg>
+        <div class="tip" id="tip"></div>
+      </div>
+      <div class="list reveal">
+        <input id="search" type="search" placeholder="Search your city or district…">
+        <div class="chips" id="regions"></div>
+        <ul id="cities"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="sec">
+  <div class="wrap">
+    <p class="eyebrow reveal">How it works</p>
+    <h2 class="reveal">From enquiry to energy in 6 steps</h2>
+    <ol class="steps">
+      <li class="reveal"><b>1</b><h4>Free site survey</h4><p>Roof, shadow and load analysis.</p></li>
+      <li class="reveal"><b>2</b><h4>Design &amp; quote</h4><p>Transparent BOM with subsidy shown.</p></li>
+      <li class="reveal"><b>3</b><h4>Registration</h4><p>Portal, DISCOM and loan paperwork.</p></li>
+      <li class="reveal"><b>4</b><h4>Installation</h4><p>Certified crew, typically 3–7 days.</p></li>
+      <li class="reveal"><b>5</b><h4>Net metering</h4><p>Inspection and meter commissioning.</p></li>
+      <li class="reveal"><b>6</b><h4>Subsidy credit</h4><p>Direct to your bank account.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec dark why">
+  <div class="wrap grid3">
+    <div class="card glass reveal"><h3>Tier-1 equipment</h3><p>Branded modules, inverters and LiFePO₄ cells with long warranties.</p></div>
+    <div class="card glass reveal"><h3>Local service teams</h3><p>Engineers and AMC support across Tamil Nadu and key Indian states.</p></div>
+    <div class="card glass reveal"><h3>Live monitoring</h3><p>Track generation, savings and EV charging from your phone.</p></div>
+  </div>
+</section>
+
+<section id="faq" class="sec">
+  <div class="wrap narrow">
+    <p class="eyebrow reveal">FAQ</p>
+    <h2 class="reveal">Common questions</h2>
+    <details class="reveal"><summary>Who is eligible for the PM Surya Ghar subsidy?</summary><p>Indian residential households with a valid electricity connection and a suitable roof of their own. Installation must be through a registered vendor with DCR modules.</p></details>
+    <details class="reveal"><summary>How long until I receive the subsidy?</summary><p>After inspection and net-meter commissioning, central subsidy is typically credited within about 30 days, subject to portal processing.</p></details>
+    <details class="reveal"><summary>Will solar work during power cuts?</summary><p>Grid-tied systems switch off for safety. Add a hybrid inverter with battery storage for backup.</p></details>
+    <details class="reveal"><summary>Can I charge my EV from solar?</summary><p>Yes. We integrate EV chargers with your solar system so daytime charging runs on your own generation.</p></details>
+    <details class="reveal"><summary>Do you serve outside Tamil Nadu?</summary><p>Yes. See the India map above; for other regions we work with local partners and our own project teams.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="sec dark contact">
+  <div class="wrap grid2">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let's power your future</h2>
+      <p class="sub">Tell us about your property and we'll respond with a free survey slot and subsidy-inclusive quote.</p>
+      <p class="links"><a href="https://www.linkedin.com/company/enervexpowerenterprise" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/enervex_power/" target="_blank" rel="noopener">Instagram</a></p>
+      <p class="note">Phone / email / address: add your official details here.</p>
+    </div>
+    <form id="form" class="card glass">
+      <input required placeholder="Full name" name="name">
+      <input required placeholder="Phone number" name="phone" pattern="[0-9+ ]{10,14}">
+      <input placeholder="City / District" name="city">
+      <select name="interest"><option>Rooftop Solar</option><option>EV Charging</option><option>Battery Storage</option><option>Solar + Storage + EV</option></select>
+      <textarea rows="3" placeholder="Tell us about your requirement"></textarea>
+      <button class="btn full" type="submit">Request callback</button>
+      <p id="formMsg" class="note"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span class="brand"><span class="bolt">⚡</span>ENER<b>VEX</b> Power Enterprise</span>
+    <span>© <span id="yr"></span> ENERVEX Power Enterprise. All rights reserved.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
