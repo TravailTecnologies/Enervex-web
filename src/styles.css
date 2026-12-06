@@ -759,3 +759,36 @@ footer .brand,.fcols h5{color:#fff}
  .pipe-n{top:-6px;margin-left:0;left:40px}
  .pipe-t{flex:1;min-width:0;display:flex;flex-direction:column}.pipe b{margin-top:0}
 }
+
+/* ---------- mobile logo / nav fit ---------- */
+@media(max-width:900px){
+ .hero-in{padding-top:128px}
+}
+@media(max-width:560px){
+ .nav{top:10px;left:10px;right:10px;padding:8px 12px 8px 14px;min-height:60px;border-radius:18px;gap:10px}
+ .logo-link{flex:0 1 auto;min-width:0;margin-right:auto}
+ .logo-link img,.nav.solid .logo-link img{height:44px;width:auto;max-width:100%;object-fit:contain}
+ .burger{flex:0 0 auto;width:44px;height:44px;margin-right:-6px}
+ .burger span{left:10px;right:10px}.burger span:first-child{top:16px}.burger span:last-child{top:26px}
+ .nav nav{inset:78px 10px auto 10px}
+ .hero-in{padding-top:120px}
+ .hero .eyebrow{max-width:100%;white-space:normal;line-height:1.5;font-size:.64rem;letter-spacing:.14em}
+}
+@media(max-width:360px){
+ .logo-link img,.nav.solid .logo-link img{height:38px}
+}
+
+/* ---------- crisp vector logo lockup (nav) ---------- */
+.logo-link{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-link .lg-mark{width:42px;height:42px;flex:0 0 auto;filter:drop-shadow(0 4px 10px rgba(26,63,176,.25))}
+.logo-link .lg-text{display:flex;flex-direction:column;line-height:1;gap:4px}
+.logo-link .lg-text b{font-family:inherit;font-weight:800;font-size:1.45rem;letter-spacing:.02em}
+.logo-link .lg-text i{font-style:normal;color:#1a3fb0}
+.logo-link .lg-text u{text-decoration:none;color:#1f8a3a}
+.logo-link .lg-text small{font-size:.6rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#0a0a0a;white-space:nowrap}
+@media(max-width:560px){
+ .logo-link{gap:8px}
+ .logo-link .lg-mark{width:38px;height:38px}
+ .logo-link .lg-text b{font-size:1.25rem}
+ .logo-link .lg-text small{font-size:.5rem;letter-spacing:.18em}
+}
