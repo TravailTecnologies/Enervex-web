@@ -724,3 +724,38 @@ footer .brand,.fcols h5{color:#fff}
 .b2b-banner h3{color:#fff;font-size:1.4rem}.b2b-banner p{color:#c9d4cf;margin-top:6px}.b2b-banner .btn{position:relative;flex:none}
 @media(max-width:1100px){.b2b-grid{grid-template-columns:repeat(2,1fr)}.b2b-terms{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.b2b-grid,.b2b-terms{grid-template-columns:1fr}.b2b-banner{flex-direction:column;align-items:flex-start;padding:26px 22px}.b2b-banner .btn{width:100%}}
+
+/* ===== Flow diagram: responsive ===== */
+.flow{flex-wrap:nowrap;gap:0;justify-content:center;align-items:center}
+.flow .fl{flex:0 1 auto;min-width:0;gap:0}
+.flow .fl i{flex:1 1 28px;min-width:18px;max-width:60px;width:auto}
+.flow .node{white-space:nowrap}
+@media(max-width:1100px){.flow .node{font-size:.78rem;padding:10px 12px;white-space:normal;text-align:center}}
+@media(max-width:900px){
+ .flow{flex-direction:column;align-items:stretch;max-width:420px;margin-inline:auto}
+ .flow .fl{flex-direction:column;align-items:center;width:100%}
+ .flow .node{width:100%;text-align:center;font-size:.95rem;padding:14px 16px}
+ .flow .fl i{flex:none;width:3px;height:26px;min-width:0;max-width:none;background:repeating-linear-gradient(180deg,var(--green) 0 6px,transparent 6px 12px);background-size:3px 12px;animation:dashV 1s linear infinite}
+}
+@keyframes dashV{to{background-position:0 12px}}
+
+/* ===== Energy pipeline (replaces flow boxes) ===== */
+.pipe{margin-top:56px;padding:34px 28px 30px;border:1px solid var(--line);border-radius:24px;background:#fff;box-shadow:var(--sh1)}
+.pipe-h{font:700 .75rem Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--gd);margin-bottom:26px}
+.pipe ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.pipe li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;opacity:0;animation:riseIn .6s calc(var(--i)*.15s + .2s) both}
+.pipe li:not(:last-child):after{content:"";position:absolute;top:31px;left:calc(50% + 40px);right:calc(-50% + 40px);height:3px;background:repeating-linear-gradient(90deg,var(--green) 0 8px,transparent 8px 16px);background-size:16px 3px;animation:dash 1s linear infinite}
+.pipe-ic{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:#e5f8ee;color:var(--gd);border:2px solid var(--green);transition:.3s;position:relative}
+.pipe li:hover .pipe-ic{background:var(--green);color:#0a0a0a;transform:scale(1.1);box-shadow:0 0 0 8px rgba(0,196,111,.18)}
+.pipe-n{position:absolute;top:-8px;margin-left:46px;width:24px;height:24px;border-radius:50%;background:#0a0a0a;color:#fff;font:700 .72rem Sora;display:grid;place-items:center;z-index:2}
+.pipe b{font:700 .95rem Sora;margin-top:14px;color:#0a0a0a}
+.pipe small{color:#3d4a44;font-size:.82rem;margin-top:2px}.pipe-t{display:flex;flex-direction:column;align-items:inherit}
+@media(max-width:900px){
+ .pipe{padding:26px 20px}
+ .pipe ol{grid-template-columns:1fr;gap:22px;padding-left:4px}
+ .pipe li{flex-direction:row;flex-wrap:wrap;align-items:center;text-align:left;gap:0 16px;padding:0}
+ .pipe li:not(:last-child):after{top:64px;bottom:-22px;left:31px;right:auto;width:3px;height:auto;background:repeating-linear-gradient(180deg,var(--green) 0 6px,transparent 6px 12px);background-size:3px 12px;animation:dashV 1s linear infinite}
+ .pipe-ic{flex:none;width:60px;height:60px}
+ .pipe-n{top:-6px;margin-left:0;left:40px}
+ .pipe-t{flex:1;min-width:0;display:flex;flex-direction:column}.pipe b{margin-top:0}
+}

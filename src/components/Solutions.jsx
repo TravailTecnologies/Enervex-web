@@ -40,8 +40,13 @@ export default function Solutions() {
       </div>
       <div className="wrap">
       <div className="hs-dots">{items.map((x, k) => <button key={k} aria-label={'Go to ' + (k + 1)} className={k === idx ? 'on' : ''} onClick={() => go(k)} />)}</div>
-      <Reveal className="flow">
-        {['Sun & wind', 'Generation', 'Inverter + battery', 'Smart controls & AI', 'Site / grid / EV'].map((n, i) => <span key={n} className="fl"><div className="node">{n}</div>{i < 4 && <i />}</span>)}
+      <Reveal className="pipe">
+        <p className="pipe-h">How the energy flows</p>
+        <ol>
+          {[['sun', 'Sun & wind', 'Free, clean input'], ['bolt', 'Generation', 'Solar & wind output'], ['battery', 'Inverter + battery', 'Convert and store'], ['cpu', 'Smart controls & AI', 'Optimise every kWh'], ['plug', 'Site / grid / EV', 'Power where needed']].map(([ic, t, d], i) => (
+            <li key={t} style={{ '--i': i }}><span className="pipe-n">{i + 1}</span><div className="pipe-ic"><Icon n={ic} size={26} /></div><div className="pipe-t"><b>{t}</b><small>{d}</small></div></li>
+          ))}
+        </ol>
       </Reveal>
     </div></section>
   );
