@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useScrollY } from '../hooks.jsx';
 
-const links = [['solutions', 'Solutions'], ['ai', 'AI Software'], ['enterprise', 'Enterprise'], ['subsidy', 'Subsidies'], ['calculator', 'Calculator'], ['process', 'How it works'], ['faq', 'FAQ']];
+const links = [['solutions', 'Solutions'], ['b2b', 'B2B Products'], ['ai', 'AI Software'], ['enterprise', 'Enterprise'], ['subsidy', 'Subsidies'], ['calculator', 'Calculator'], ['process', 'How it works'], ['faq', 'FAQ']];
 export default function Nav() {
   const { y, pct } = useScrollY(); const [open, setOpen] = useState(false);
   return (

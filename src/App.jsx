@@ -3,6 +3,7 @@ import Nav from './components/Nav.jsx';
 import Hero from './components/Hero.jsx';
 import Solutions from './components/Solutions.jsx';
 import Products from './components/Products.jsx';
+import B2B from './components/B2B.jsx';
 import AI from './components/AI.jsx';
 import Enterprise from './components/Enterprise.jsx';
 import Subsidy from './components/Subsidy.jsx';
@@ -18,7 +19,7 @@ export default function App() {
   }, []);
   const pick = c => { setCity(c); document.getElementById('contact').scrollIntoView({ behavior: 'smooth' }); };
   return (<>
-    <Nav /><Hero /><Solutions /><Products /><AI /><Enterprise /><Subsidy /><Calculator />
+    <Nav /><Hero /><Solutions /><Products /><B2B /><AI /><Enterprise /><Subsidy /><Calculator />
     <Locations onPick={pick} /><Process /><Why /><FAQ />
     <Contact city={city} setCity={setCity} /><Footer />
   </>);
